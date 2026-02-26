@@ -8,7 +8,7 @@ Find the PDF file here Hidden Confidential Document and uncover the flag within 
 # Solve:
 
 ```
-exiftool confidential.pdf
+a@a:exiftool confidential.pdf
 ExifTool Version Number         : 12.76
 File Name                       : confidential.pdf
 Directory                       : .
